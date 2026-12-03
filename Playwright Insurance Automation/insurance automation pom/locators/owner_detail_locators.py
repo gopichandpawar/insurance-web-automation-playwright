@@ -1,0 +1,11 @@
+class OwnerDetailLocators:
+    FULL_NAME = "//input[@id='owner-name']"
+    DATE_OF_BIRTH = "//input[@id='owner-dob']"
+    EMAIL = "//input[@id='owner-email']"
+    PHONE = "//input[@id='owner-phone']"
+    ADDRESS = "//input[@id='owner-address']"
+    NOM_NAME = "//input[@id='nominee-name']"
+    RELATIONSHIP = "//select[@id='nominee-relation']"
+    AGE = "//input[@id='nominee-age']"
+    DECLARATION = "//input[@id='declaration']"
+    PAYABLE = "//button[@type='submit']"
